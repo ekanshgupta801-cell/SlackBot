@@ -1,25 +1,14 @@
- Slack Welcome Bot
+Slack Welcome Bot
 
-A TypeScript Slack bot built with @slack/bolt that welcomes new channel members, responds to a secret codeword, and greets members in threads.
+A TypeScript Godfather Slack bot built with @slack/bolt that welcomes new channel members, responds to a secret codeword, and greets members in threads.
 
-✨ Features
+Features
 
 • Channel Welcome Messages: Automatically tags and welcomes new users (member_joined_channel) when they join the configured channel.
 • Secret Codeword Listener: Listens for the codeword (omerta, case-insensitive) and replies with a custom message.
 • Greeting Auto-Reaction & Thread Reply: Reacts with :wave: (👋) and replies in a thread whenever someone says hi, hello, or hey in the welcome channel.
 
-🛠️ Tech Stack
-
-• Runtime & Language: Node.js, TypeScript (tsx)
-• Framework: @slack/bolt
-• Configuration: dotenv
-
-📂 Project Structure
-
-Show Code
-Download diagram SVG
-
-🚀 Setup & Running Locally
+ Setup & Running Locally
 
 1. Install dependencies:bash
 npm install
